@@ -369,7 +369,7 @@ const renderCat=function(){
  count.textContent=`${data.length} grimórios · ${data.reduce((n,x)=>n+x.visible.length,0)} conhecimentos`;
  if(!data.length){host.innerHTML='<p class="mini">Nenhum grimório ou magia encontrado.</p>';return}
  const active=data.find(x=>x.key===activeLoreBook);
- const nav=data.map(x=>`<button type="button" data-lore-book="${E(x.key.replace("\u001f","|||"))}" aria-pressed="${x.key===activeLoreBook}" class="lore-nav-button${x.key===activeLoreBook?" active":""}"><span>${E(loreBook(x.name))}</span></button>`).join("");
+ const nav=groups.map(([order,list])=>`<section class="lore-nav-group"><h4>${E(orderNames[order]||order)}</h4><div class="lore-nav-buttons">${list.map(x=>`<button type="button" data-lore-book="${E(x.key.replace("\u001f","|||"))}" aria-pressed="${x.key===activeLoreBook}" class="lore-nav-button${x.key===activeLoreBook?" active":""}"><span>${E(loreBook(x.name))}</span></button>`).join("")}</div></section>`).join("");
  const spell=function(a){
  const desc=clean(a).replace(/\s*TER fixo, definições prontas; sem harmônicos\.\s*$/i,"").trim(),idx=spells.indexOf(a),long=desc.length>330;
  const split=long?desc.lastIndexOf(" ",310):-1,cut=split>0?split:310;
