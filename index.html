@@ -69,6 +69,63 @@ main .panel-colour-legend{margin:0 0 14px;padding:8px 12px;border:1px solid #ad8
 .panel-colour-key>span{display:inline-flex;align-items:center;gap:7px}
 .panel-colour-key i{display:inline-block;width:4px;height:19px;border-radius:2px;background:var(--panel-stripe)}
 @media print{.panel-colour-legend{display:none}}
+</style><style id="site-typography-standard">
+:root{--type-page:clamp(1.8rem,3.1vw,2.1875rem);--type-panel:1.125rem;--type-subhead:1rem;--type-body:1rem;--type-control:.875rem;--type-meta:.8125rem;--type-ref:.75rem;--weight-title:600;--panel-pad:14px;--panel-gap:10px}
+main{font-size:var(--type-body);line-height:1.55}
+main h2{font-family:Georgia,"Times New Roman",serif;font-size:var(--type-page);font-weight:400;line-height:1.2;margin:5px 0 16px}
+main h3,main .lore-active-heading h3,main #sig-catalog-list .lore-active-heading h3{font-family:Georgia,"Times New Roman",serif;font-size:var(--type-panel);font-weight:var(--weight-title);line-height:1.35;color:var(--green);margin:0 0 12px}
+main h4,main h5,main .tool-subgroup-heading,main .contextual-rule-body h4,main .casting-guide h4,main .casting-guide .casting-ref-content h4,main .engine-picker-group .engine-picker-heading,main .engine-fixed h4,main .reference-picker .lore-entry h4,main #sig-catalog-list .lore-spell-name,main .reference-picker .lore-spell-name{font-family:Georgia,"Times New Roman",serif;font-size:var(--type-subhead);font-weight:var(--weight-title);line-height:1.4;color:var(--green);margin:14px 0 6px}
+main .tool-subgroup-heading{margin:0 0 9px;padding:4px 0;letter-spacing:0}
+main .engine-picker-group .engine-picker-heading,main .engine-fixed h4,main #sig-catalog-list .lore-spell-name,main .reference-picker .lore-spell-name{margin:0 0 8px}
+main p,main li,main .ruletext,main .contextual-rule-body p,main .sig-ref p,main .sig-output,main .notice,main #sig-catalog-list .lore-description,main .reference-picker .lore-description{font-size:var(--type-body);line-height:1.6}
+main p,main details p{margin:0 0 var(--panel-gap)}
+main p:last-child{margin-bottom:0}
+main .mini,main .context-review-status,main .global-search-path,main small,main .lore-spell-meta,main #sig-catalog-list .lore-spell-meta{font:400 var(--type-meta)/1.5 system-ui,sans-serif;color:var(--muted);letter-spacing:0}
+main .ref{font:400 var(--type-ref)/1.5 system-ui,sans-serif;letter-spacing:.025em;text-transform:none;color:#826c4c;margin-top:12px}
+main strong,main b{font-weight:700}
+main label{font:600 var(--type-control)/1.4 Georgia,"Times New Roman",serif;color:#685740}
+main label small,main label .mini{font-weight:400}
+main input:not([type=checkbox]),main select,main textarea{font:400 var(--type-body)/1.4 Georgia,"Times New Roman",serif}
+main button:not(.playing):not(.global-search-item),nav button{font-family:Georgia,"Times New Roman",serif;font-size:var(--type-control);font-weight:600;line-height:1.35;white-space:normal}
+main .global-search-item{font:400 var(--type-body)/1.5 Georgia,"Times New Roman",serif}
+main .global-search-item strong{font-size:var(--type-panel);font-weight:600}
+main .global-search-excerpt{font-size:var(--type-body)}
+main #sig-catalog-list .lore-nav-button,main .reference-picker .lore-nav-button,main .leo-special-nav button{font:600 var(--type-control)/1.35 Georgia,"Times New Roman",serif;min-height:4rem;height:auto;max-height:none;padding:10px;overflow-wrap:anywhere}
+main #sig-catalog-list .lore-nav-group h4,main .reference-picker .lore-nav-group h4{font:600 var(--type-subhead)/1.35 Georgia,"Times New Roman",serif;letter-spacing:0;text-transform:none;min-height:0;margin:0 0 8px}
+main #sig-catalog-list .lore-nav-buttons,main .reference-picker .lore-nav-buttons{gap:8px}
+main .lore-nav,main #sig-catalog-list .lore-nav,main .reference-picker .lore-nav{align-items:stretch}
+main .lore-nav-group{display:flex;flex-direction:column}
+main table{font-size:var(--type-control);line-height:1.45}
+main table th,main .context-rule-table th{font:600 var(--type-control)/1.4 Georgia,"Times New Roman",serif;text-transform:none;letter-spacing:0}
+main table td{font-size:var(--type-control)}
+main .tool-disclosure,main .sig-ref,main #rules>details,main .casting-ref,main .legacy-tool-records{padding:0;border-radius:5px;margin:8px 0;overflow:visible}
+main details>summary,main .tool-disclosure>summary,main .casting-guide .casting-ref>summary,main .context-rule-more>summary{font:600 var(--type-panel)/1.4 Georgia,"Times New Roman",serif;color:var(--green);padding:12px var(--panel-pad);list-style:none;cursor:pointer;display:flex;align-items:baseline;gap:8px;overflow-wrap:anywhere}
+main details>summary::-webkit-details-marker{display:none}
+main details>summary::before{content:"▸";color:#927345;flex:none;font-size:.9rem}
+main details[open]>summary::before{content:"▾"}
+main details[open]>summary{border-bottom:1px solid var(--line)}
+main details:not([open])>:not(summary){display:none!important}
+main .tool-panel-fold>.tool-fold-content{padding:var(--panel-pad)!important;margin:0!important;min-width:0}
+main .tool-panel-fold>.tool-fold-content>.tool-fold-redundant{display:none!important}
+main .tool-disclosure:not(.tool-panel-fold)>:not(summary):not(.contextual-rule-body),main .sig-ref:not(.tool-panel-fold)>:not(summary):not(.contextual-rule-body),main #rules>details>:not(summary){margin:var(--panel-gap) var(--panel-pad)}
+main .contextual-rule-body,main .casting-guide .casting-ref-content{padding:var(--panel-pad)}
+main .contextual-rule-body>h4:first-child{margin-top:0}
+main .tool-disclosure .toolbar,main .sig-ref .toolbar{margin-top:12px;margin-bottom:12px}
+main .toolbar:empty{display:none!important}
+main .ability-application{padding:0;margin:5px 0}
+main .ability-application>summary{font-size:var(--type-control);padding:6px 8px}
+main .ability-application[open]{padding:0}
+main .ability-application>p{font-size:var(--type-control);margin:8px}
+main .panel-colour-legend>summary{font-size:var(--type-control);padding:4px 0}
+main .panel-colour-legend[open]>summary{border-bottom:0}
+main #sig-catalog-list .lore-entry,main .reference-picker .lore-entry{padding:var(--panel-pad)}
+main .lore-entry .engine-joker{padding-top:10px;margin-top:12px;border-top:1px solid var(--line)}
+main .sig-fields{gap:14px}
+main .sig-fields label>input,main .sig-fields label>select,main .sig-fields label>textarea{margin-top:5px}
+main .tool-disclosure .sig-card,main .tool-disclosure .panel{min-width:0}
+main .page [hidden],main .global-search-page[hidden]{display:none!important}
+@media(max-width:760px){:root{--panel-pad:12px;--type-panel:1.0625rem}main .tool-disclosure>summary{padding:11px var(--panel-pad)}}
+@media print{main .tool-disclosure{overflow:visible}main .reference-picker .lore-entry[hidden],main .reference-picker .lore-active-panel[hidden]{display:block!important}}
 </style></head><body><header><div class="eyebrow">Nova Europa · O Grande Jogo · Era do Vapor</div><h1>Castelo Falkenstein</h1><div class="orn">♠ ♦ ❦ ♥ ♣</div><p>Diário particular de uma Persona Dramática</p></header><nav id="nav"></nav><main>
 <section class="page" id="diario"><div class="kicker">Volume I · Memórias e confidências</div><h2 id="displayname">Meu diário</h2><p>Um relato de minha vida, meus feitos e minhas ambições na Nova Europa.</p><div class="toolbar"><button class="primary" id="save">Salvar diário</button><button id="export">Exportar cópia JSON</button><button id="import">Importar cópia</button><button onclick="window.print()">Imprimir / PDF</button><span class="status" id="status" role="status">Pronto para escrever</span><input type="file" id="importfile" accept=".json,application/json" hidden></div><div class="profile"><div><div class="portrait" id="portrait"></div><label for="photo">Inserir retrato</label><input type="file" id="photo" accept="image/*"><button id="removephoto" class="danger" style="margin-top:8px">Remover retrato</button></div><div><div class="grid" id="identity"></div><div class="summary" id="stats"></div><label>Epígrafe ou lema pessoal</label><input data-path="motto" placeholder="Uma frase para abrir minhas memórias..."></div></div><hr><div class="grid"><div class="panel"><h3>Minha história</h3><textarea data-path="story" rows="9" placeholder="Escreva em primeira pessoa, como sua Persona."></textarea></div><div class="panel"><h3>Correspondência e anotações</h3><textarea data-path="notes" rows="9" placeholder="Cartas, rumores, promessas, segredos..."></textarea></div></div><hr><div class="toolbar"><h3 style="margin:0">Entradas do diário</h3><button class="primary" id="addentry">+ Nova entrada</button></div><div id="entries"></div><hr><h3>Objetivos e progresso</h3><div class="grid three" id="goals"></div><label>Treinamentos, feitos realizados e avanços acordados com o Anfitrião</label><textarea data-path="progress" rows="5"></textarea><span class="ref">Livro básico, pp. 154–158, 164–165</span></section>
 <section class="page" id="criacao" hidden><div class="kicker">Volume II · A pessoa por trás da aventura</div><h2>Criação de personagem</h2><p>Responda às perguntas na voz da Persona. As respostas alimentam o seu diário; nome, origem e objetivos são compartilhados entre as abas.</p><div class="notice">Regra básica: uma Habilidade Ótima (8), quatro Boas (6) e uma Fraca (2). Outras ficam Medianas (4). Para cada Ótima adicional, adicione uma Fraca; para cada Excepcional, duas Fracas; para cada Extraordinária, três Fracas. Magos começam com Feitiçaria Boa. A errata esclarece: são habilidades adicionais, não melhorias de uma das escolhas iniciais.</div><div class="summary" id="qstats"></div><div id="questions" class="grid"></div><div class="toolbar"><button onclick="go('ficha')" class="primary">Continuar para as Habilidades</button><button onclick="go('diario')">Voltar ao diário</button></div><span class="ref">Livro básico, pp. 155, 157–158 (p. 156 é exemplo de diário); Errata 1.3, correção de Habilidades</span></section>
@@ -151,7 +208,7 @@ const rules=[
 ['Variantes opcionais','Limite rígido de cartas','Alternativa I (Fraca a Extraordinária): 1, 1, 2, 2, 3, 4 cartas por feito. Alternativa II: 1, 2, 2, 3, 4, 4. A regra padrão permite jogar todas as cartas da mão. As ferramentas de mesa permitem escolher o limite.','The Feat Variations, pp. 5–6'],
 ['Variantes opcionais','Outras variantes de feitos','Half-Off altera o valor de cartas fora do naipe correto; consulte as duas opções nas pp. 7–8. A variante harmônica cria consequências narrativas conforme naipes; a Dwarfish Requirement amplia a escala de requisitos para 13 graus, de 2 a 26, reduzindo a necessidade de cartas do Anfitrião. Não são regras padrão.','The Feat Variations, pp. 7–22'],
 ['Variantes opcionais','Tarô para feitiçaria e Fortuna','São dois suplementos diferentes. Tarot Variation substitui o baralho mágico; Second Tarot Variation substitui o baralho da Fortuna. Correspondência: Copas = Copas, Ouros = Pentáculos, Espadas = Espadas, Paus = Bastões. Valores: 2–10 nominais, Pajem 11, Cavaleiro 12, Rainha 13, Rei 14, Ás 15. Arcanos maiores têm efeitos individuais; consulte suas tabelas. As ferramentas deste site usam somente baralho comum.','The Tarot Variation, pp. 3–5; The Second Tarot Variation, pp. 3–6']];
-let category='Todas';let cats=['Todas',...new Set(rules.map(r=>r[0]))];$('rulecats').innerHTML=cats.map(c=>`<button data-cat="${esc(c)}">${esc(c)}</button>`).join('');function renderRules(){let q=norm($('rulesearch').value.trim());document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('active',b.dataset.cat===category));let list=rules.filter(r=>(q||category==='Todas'||r[0]===category)&&norm(r.join(' ')).includes(q));$('rules').innerHTML=list.length?list.map(([cat,t,txt,ref,contextId,contextCat])=>`<details ${q?'open':''}><summary>${esc(t)} <span class="mini">· ${esc(cat)}</span></summary><p class="ruletext" style="white-space:pre-line">${esc(contextId&&txt.length>420?txt.slice(0,txt.lastIndexOf(" ",400))+"…":txt)}</p>${contextId?`<button type="button" data-context-id="${esc(contextId)}" data-context-cat="${esc(contextCat)}">Abrir regra detalhada e tabelas</button>`:""}<span class="ref">${esc(ref)}</span>${t==="Suplemento · Livro dos Sigilos"?'<div class="toolbar"><button data-rule-tool="sigils">Abrir ferramentas do Livro dos Sigilos</button></div>':t==="Suplemento · Comme Il Faut"?'<div class="toolbar"><button data-rule-tool="cif">Abrir ferramentas de sociedade e recursos</button></div>':t==="Suplemento · Memórias de Auberon"?'<div class="toolbar"><button data-rule-tool="auberon">Abrir ferramentas de Natureza feérica</button></div>':t==="Suplemento · Steam Age"?'<div class="toolbar"><button data-rule-tool="steam">Abrir oficina de Engenharia</button></div>':t==="Suplemento · Curious Creatures"?'<div class="toolbar"><button data-rule-tool="criaturas">Abrir ferramentas de criaturas e familiares</button></div>':""}</details>`).join(''):'<p class="empty">Nenhuma regra encontrada. Tente outro termo.</p>'};$('rulecats').onclick=e=>{if(e.target.dataset.cat){category=e.target.dataset.cat;$('rulesearch').value='';renderRules()}};$('rulesearch').oninput=renderRules;
+let category='Todas';let cats=['Todas',...new Set(rules.map(r=>r[0]))];$('rulecats').innerHTML=cats.map(c=>`<button data-cat="${esc(c)}">${esc(c)}</button>`).join('');function renderRules(){let q=norm($('rulesearch').value.trim());document.querySelectorAll('[data-cat]').forEach(b=>b.classList.toggle('active',b.dataset.cat===category));let list=rules.filter(r=>(q||category==='Todas'||r[0]===category)&&norm(r.join(' ')).includes(q));$('rules').innerHTML=list.length?list.map(([cat,t,txt,ref,contextId,contextCat])=>`<details ${q?'open':''}><summary>${esc(t)} <span class="mini">· ${esc(cat)}</span></summary><p class="ruletext" style="white-space:pre-line">${esc(txt)}</p>${contextId?`<button type="button" data-context-id="${esc(contextId)}" data-context-cat="${esc(contextCat)}">Abrir regra detalhada e tabelas</button>`:""}<span class="ref">${esc(ref)}</span>${t==="Suplemento · Livro dos Sigilos"?'<div class="toolbar"><button data-rule-tool="sigils">Abrir ferramentas do Livro dos Sigilos</button></div>':t==="Suplemento · Comme Il Faut"?'<div class="toolbar"><button data-rule-tool="cif">Abrir ferramentas de sociedade e recursos</button></div>':t==="Suplemento · Memórias de Auberon"?'<div class="toolbar"><button data-rule-tool="auberon">Abrir ferramentas de Natureza feérica</button></div>':t==="Suplemento · Steam Age"?'<div class="toolbar"><button data-rule-tool="steam">Abrir oficina de Engenharia</button></div>':t==="Suplemento · Curious Creatures"?'<div class="toolbar"><button data-rule-tool="criaturas">Abrir ferramentas de criaturas e familiares</button></div>':""}</details>`).join(''):'<p class="empty">Nenhuma regra encontrada. Tente outro termo.</p>'};$('rulecats').onclick=e=>{if(e.target.dataset.cat){category=e.target.dataset.cat;$('rulesearch').value='';renderRules()}};$('rulesearch').oninput=renderRules;
 const books=[['Castle Falkenstein — Core Book / Core Rules','Livro básico (dois arquivos)','Cenário, criação e diário, habilidades, testes, combate, magia e invenções.'],['Comme Il Faut — All Things Right & Proper','Suplemento','Sociedade, etiqueta, estilo de vida e regras adicionais.'],['Book of Sigils','Suplemento','Tradições, ordens, grimórios e duelos mágicos.'],['Memoirs of Auberon of Faerie','Suplemento','História, linhagens e poderes feéricos.'],['Curious Creatures','Suplemento','Criaturas, animais, familiares e personagens não humanos.'],['Six-Guns & Sorcery','Suplemento','Américas, pistoleiros e magia regional.'],['Steam Age','Suplemento','Veículos e máquinas extraordinárias.'],['The Lost Notebooks of Leonardo da Vinci','Suplemento','Engenharia mágica e autômatos.'],['Errata 1.3','Correções','Correções para o livro básico e suplementos.'],['The Ability Variations (Updated)','Opcional','Especializações, naipes alternativos e melhoria por pontos.'],['The Feat Variations (Updated)','Opcional','Limites de cartas, valores alternativos, harmônicas e requisitos.'],['The Tarot Variation','Opcional','Tarô para o baralho de Feitiçaria.'],['The Second Tarot Variation','Opcional','Tarô para o baralho da Fortuna.'],["Babbage’s Engine",'Aventura','Entretenimento de aventura; reservado ao Anfitrião.'],['Firearms & Margarine','Aventura','Mistério na Cidade das Luzes; reservado ao Anfitrião.'],['Reap the Whirlwind','Aventura','Aventura de ciência extraordinária; reservado ao Anfitrião.'],['The Black Lady of Brodick Castle','Aventura','Mistério de assombração; reservado ao Anfitrião.']];$('books').innerHTML=[...new Set(books.map(b=>b[1]))].sort((a,b)=>a.localeCompare(b,"pt-BR")).map(type=>'<section class="engine-picker-group bibliography-group"><h3 class="engine-picker-heading">'+esc(type)+'</h3>'+books.filter(b=>b[1]===type).sort((a,b)=>a[0].localeCompare(b[0],"pt-BR",{sensitivity:"base"})).map(([n,t,d])=>`<div class="bookrow"><strong>${esc(n)}</strong><div>${esc(d)}</div></div>`).join('')+'</section>').join('');
 sync();renderEntries();renderAbilities();initTest();newHand();renderMagic();renderRules();go('diario');
 </script><script>
@@ -394,10 +451,10 @@ const renderCat=function(){
  const spell=function(a){
  const desc=clean(a).replace(/\s*TER fixo, definições prontas; sem harmônicos\.\s*$/i,"").trim(),idx=spells.indexOf(a),long=desc.length>330;
  const split=long?desc.lastIndexOf(" ",310):-1,cut=split>0?split:310;
- const body=long?`${E(desc.slice(0,cut))}<span data-lore-ellipsis>…</span><span id="lore-full-${idx}" hidden>${E(desc.slice(cut))}</span>`:E(desc);
+ const body=E(desc);
  const cost=a[3]===null?"TE a conferir":a[3]+(a[1]==="Cantrips"?" TER":" TE");
  const aspect=a[4]==="*"?"Sem alinhamento":a[4]==="none"?"Sem afinidade indicada":a[4]||"Aspecto a conferir";
- return `<article class="lore-entry" data-global-spell="${idx}"><h4 class="lore-spell-name">${E(loreName(a[2]))}</h4><p class="lore-description">${body}</p>${long?`<button type="button" class="lore-more" data-lore-more="${idx}" aria-expanded="false" aria-controls="lore-full-${idx}">Mostrar mais ▾</button>`:""}<div class="lore-entry-footer"><span class="lore-spell-meta">${E(cost)} · <span class="${a[4]&&"♦♥".includes(a[4])?"red":""}">${E(aspect)}</span>${a[8]?' <abbr title="Magia assinalada para definição de dano (Comme Il Faut, p. 87)">☆</abbr>':""} · ${E(source(a))}, p. ${E(a[6])}${a[7]&&a[7]!=="Tradução do efeito"?" · "+E(a[7]):""}</span>${a[3]!==null?`<button type="button" data-spell="${idx}">Enviar ao grimório pessoal</button>`:""}</div></article>`;
+ return `<article class="lore-entry" data-global-spell="${idx}"><h4 class="lore-spell-name">${E(loreName(a[2]))}</h4><p class="lore-description">${body}</p><div class="lore-entry-footer"><span class="lore-spell-meta">${E(cost)} · <span class="${a[4]&&"♦♥".includes(a[4])?"red":""}">${E(aspect)}</span>${a[8]?' <abbr title="Magia assinalada para definição de dano (Comme Il Faut, p. 87)">☆</abbr>':""} · ${E(source(a))}, p. ${E(a[6])}${a[7]&&a[7]!=="Tradução do efeito"?" · "+E(a[7]):""}</span>${a[3]!==null?`<button type="button" data-spell="${idx}">Enviar ao grimório pessoal</button>`:""}</div></article>`;
 };
  host.innerHTML=`<div id="lore-book-nav" class="lore-nav">${nav}</div><section id="lore-active-panel" class="lore-active-panel" tabindex="-1" aria-label="Magias do grimório">${active?`<div class="lore-active-heading"><div><h3>${E(loreBook(active.name))}</h3><p class="mini">${E(orderNames[active.order]||active.order)} · ${active.visible.length} ${active.visible.length===1?"magia":"magias"}</p></div><button type="button" data-lore-back>↑ Voltar aos grimórios</button></div><div class="lore-entries">${[...active.visible].sort((a,b)=>loreName(a[2]).localeCompare(loreName(b[2]),"pt-BR",{sensitivity:"base"})).map(spell).join("")}</div>`:"<p class='mini'>Selecione um grimório acima para consultar suas magias.</p>"}</section>`;
 };
@@ -1248,7 +1305,7 @@ const rr=[
  for(const [cat,group,id,title,ref,blocks,links] of entries){
   if(!sections[cat])continue;
   const d=document.createElement("details");d.id="rule-context-"+id;d.className="sig-ref contextual-rule";d.dataset.toolGroup=group;
-  const reviewed=checked.has(id),status=reviewed?"Revisão das fontes · consulta em português":"Resumo anterior · revisão integral pendente",split=blocks.length>3?2:blocks.length;d.innerHTML=`<summary>${E(title)}</summary><div class="contextual-rule-body"><p class="mini context-review-status">${E(status)}</p>${blocks.slice(0,split).map(renderBlock).join("")}${split<blocks.length?`<details class="context-rule-more"><summary>Mostrar mais — condições, tabelas e exceções</summary><div>${blocks.slice(split).map(renderBlock).join("")}</div></details>`:""}<span class="ref">${E(ref)}</span><div class="toolbar contextual-links"></div></div>`;
+  const reviewed=checked.has(id),status=reviewed?"Revisão das fontes · consulta em português":"Resumo anterior · revisão integral pendente",split=blocks.length>3?2:blocks.length;d.innerHTML=`<summary>${E(title)}</summary><div class="contextual-rule-body"><p class="mini context-review-status">${E(status)}</p>${blocks.map(renderBlock).join("")}<span class="ref">${E(ref)}</span><div class="toolbar contextual-links"></div></div>`;
   const toolbar=d.querySelector(".contextual-links");
   for(const target of links){let item=toolTitles.get(target);if(!item)continue;let b=document.createElement("button");b.type="button";b.textContent="Abrir "+item.title;b.onclick=()=>{open(item.cat);revealTool(item.node,{block:"start",behavior:window.matchMedia?.("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})};toolbar.append(b)}
   if(!toolbar.children.length)toolbar.hidden=true;
@@ -1265,7 +1322,7 @@ const rr=[
 (function leonardo(){
 const source="The Lost Notebooks of Leonardo da Vinci",rows=window.cfLeonardoCatalog||[];
 const groups={history:"Cadernos de Leonardo e catálogo",secret:"Planos, projetos e especializações",project:"Projeto feiticeiro e tecnologias híbridas",shop:"Oficina e manufatura feiticeira",special:"Motores especializados",iron:"Ferro Estelar"};
-const panel=(id,title,ref,items,group,cat="engenharia")=>{let d=document.createElement("details");d.id="sig-leo-"+id;d.className="sig-ref contextual-rule";d.dataset.toolGroup=group;const body=items.map(([h,p])=>`<h4>${E(h)}</h4><p>${E(p)}</p>`);d.innerHTML=`<summary>${E(title)}</summary><div class="contextual-rule-body">${body.slice(0,2).join("")}${body.length>2?`<details class="context-rule-more"><summary>Mostrar mais — condições, exemplos e referências</summary><div>${body.slice(2).join("")}</div></details>`:""}<span class="ref">${E(source+" · "+ref)}</span></div>`;sections[cat].append(d);return d;};
+const panel=(id,title,ref,items,group,cat="engenharia")=>{let d=document.createElement("details");d.id="sig-leo-"+id;d.className="sig-ref contextual-rule";d.dataset.toolGroup=group;const body=items.map(([h,p])=>`<h4>${E(h)}</h4><p>${E(p)}</p>`);d.innerHTML=`<summary>${E(title)}</summary><div class="contextual-rule-body">${body.join("")}<span class="ref">${E(source+" · "+ref)}</span></div>`;sections[cat].append(d);return d;};
 const specializedIds=["intellect","dimension","temporal","workshop","modules"];
 const specializedLabels={intellect:"Motor Inteligente",dimension:"Motor Dimensional",temporal:"Motor Temporal",workshop:"Oficina feiticeira",modules:"Máquinas modulares"};
 const sizeLabels=["Minúsculo","Pequeno","Médio","Grande","Enorme","Imenso"];
@@ -1615,6 +1672,28 @@ const globalCatalogIndex=new Map();
    for(const rec of records){for(const node of rec.addedNodes)if(node.nodeType===1)scan(node);}
  });
  observer.observe(main,{childList:true,subtree:true});
+})();
+
+(function normalizeFieldTypography(){
+ const main=document.querySelector("main");if(!main)return;
+ const labels=/^(\s*)(Operação|Ativação|Ativação base|Ativação ajustada|Dificuldade|Dificuldade base|Custo|Custo base|Aspecto|Classificação|Categoria|Linhagem|Tamanho|Saúde|Resistência|Autonomia|Energia|Controle|Locomoção|Construção|Poder|Poderes|Repulsões|Especialidade|Cidade|Região|Fonte|Curinga|Companheiro)(:)/i;
+ function enhance(root){
+   if(root.nodeType!==1)return;
+   const selector=".lore-entry p,.engine-fixed p,.sig-ref p,.contextual-rule-body p";
+   const items=[...(root.matches(selector)?[root]:[]),...root.querySelectorAll(selector)];
+   for(const p of items){
+     if(p.closest(".mini,.ref,.lore-description"))continue;
+     for(const n of [...p.childNodes]){
+       if(n.nodeType!==3)continue;
+       // Only standalone label starts (paragraph or after a line break); do not bold terms within sentences.
+       if(n.previousSibling&&n.previousSibling.nodeName!=="BR")continue;
+       const match=n.nodeValue.match(labels);if(!match)continue;
+       const strong=document.createElement("strong");strong.textContent=match[2]+match[3];
+       const fragment=document.createDocumentFragment();if(match[1])fragment.append(document.createTextNode(match[1]));fragment.append(strong,document.createTextNode(n.nodeValue.slice(match[0].length)));n.replaceWith(fragment);
+     }
+   }
+ }
+ enhance(main);new MutationObserver(records=>{for(const r of records)for(const n of r.addedNodes)if(n.nodeType===1)enhance(n)}).observe(main,{childList:true,subtree:true});
 })();
 if(!storageOK)status("Arquivo de armazenamento inválido ou indisponível: exporte antes de editar.");
 })();</script></body></html>
